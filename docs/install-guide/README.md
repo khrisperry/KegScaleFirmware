@@ -198,11 +198,11 @@ KegScale Cloud is optional. Your scale keeps working at home without it. With it
 - share a scale with friends, family or housemates;
 - keep a copy of your pour history off the scale.
 
-**During testing, Cloud is free.** You need a license key from support to turn it on.
+**During testing, Cloud is free.** You need a Scale Key from support to turn it on.
 
 **1. Sign in.** In the app, go to **Settings > Sign in to KegScale Cloud**. Enter your email and tap **Email me a code**, then enter the 6-digit code from the email (it lasts 10 minutes). There is no password. After signing in, the app goes back to your taps.
 
-**2. Add your license key.** In the app's **Settings**, tap your email address at the top, then enter the key (it looks like `KEG-XXXX-XXXX-XXXX`) under **License key** and tap **Add key**. The account page shows how long Cloud is active and how many scales you can link. Adding another key adds its time to your account.
+**2. Add your Scale Key.** In the app's **Settings**, tap your email address at the top, then enter the key (it looks like `KEG-XXXX-XXXX-XXXX`) under **Scale Key** and tap **Add key**. The account page shows how long Cloud is active and how many scales you can link. Adding another key adds its time to your account.
 
 **3. Link the scale.**
 
@@ -221,7 +221,7 @@ The scale's own page shows the link under **Settings > KegScale Cloud**: its sta
 | Calibrate | Zero and calibrate the scale, at the scale |
 | Change settings | Display layout, history clean-up and update checks |
 
-The person gets an invitation email. The link in it opens the app, or the Play Store if they don't have it yet. They must sign in with **the same email address the invitation was sent to**, then tap **Accept**. People you share with don't need their own license key. You can change their permissions or tap **Stop sharing** at any time; they can also leave with **Stop seeing this scale**.
+The person gets an invitation email. The link in it opens the app, or the Play Store if they don't have it yet. They must sign in with **the same email address the invitation was sent to**, then tap **Accept**. People you share with don't need their own Scale Key. You can change their permissions or tap **Stop sharing** at any time; they can also leave with **Stop seeing this scale**.
 
 **Unlinking and leaving.** **Manage > Unlink from KegScale Cloud** stops the scale checking in; its history stays in your account, read-only. **Remove from this phone** only removes it from the app. To delete your account and everything in it, open your account page in the app and use **Delete account**.
 
@@ -296,7 +296,7 @@ Most problems are fixed by one of the steps below. If not, send support a bundle
 | Touchscreen won't pair again | Remove the pairing on both the scale page and the touchscreen's Setup, then pair again (Step 5). |
 | No sign-in code email | Check spam, and that the address is typed correctly. Codes last 10 minutes; tap **Email me a code** again for a new one. |
 | Invitation says it's for another email | Sign out in the app, then sign in with the address the invitation was sent to. Or ask the owner to invite the address you use. |
-| Away from home, the keg isn't updating | Check the scale is linked (**Manage > KegScale Cloud**, or **Settings > KegScale Cloud** on the scale's page) and that the last check-in is recent. **Paused** means your Cloud time has run out: add a license key. |
+| Away from home, the keg isn't updating | Check the scale is linked (**Manage > KegScale Cloud**, or **Settings > KegScale Cloud** on the scale's page) and that the last check-in is recent. **Paused** means your Cloud time has run out: add a Scale Key. |
 | No alerts on the phone | Check **Manage > Alerts** for that scale, and that notifications for KegScale are allowed in Android settings. Alerts need the scale linked to Cloud. |
 | Forgot the PIN | It can only be cleared over the scale's USB connection; contact support. |
 | Scale replaced | Restore your history backup on the new scale ([Replacing a scale](#replacing-a-scale)). |
