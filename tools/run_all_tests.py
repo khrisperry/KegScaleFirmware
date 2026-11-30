@@ -1,9 +1,16 @@
 #!/usr/bin/env python3
 """Run every non-destructive Keg Scale regression suite from one command.
 
-Intended for Windows PowerShell with WSL installed. Scale and Display host suites
-run inside WSL; the Playwright UI regression and Firmware release/signing checks
-run with the current Windows Python interpreter.
+Windows: needs WSL. Scale and Display host suites run inside WSL; the Playwright
+UI regression and Firmware release/signing checks run with the current Windows
+Python interpreter.
+
+macOS: the Scale host suite runs natively; the Display suite (GNU ld/glibc only)
+runs in a Linux container built from tools/linux-host/Dockerfile, so Docker must
+be running (brew install colima docker && brew services start colima). Python
+needs playwright (pip install playwright && python -m playwright install chromium).
+
+Linux: everything runs natively.
 
 All emitted result lines begin with PASS: or FAIL:. Interactive terminals render
 PASS in green and FAIL in red. Set NO_COLOR=1 or pass --no-color to disable ANSI
@@ -181,6 +188,51 @@ def wsl_bash_command(wsl: str, repo: Path, script: str) -> list[str] | None:
     ]
 
 
+LINUX_HOST_IMAGE = "kegscale-linux-host"
+LINUX_HOST_DOCKERFILE_DIR = ROOT / "tools" / "linux-host"
+
+
+def docker_linux_command(scale: Path, display: Path) -> list[str] | None:
+    """Run the Display host suite in a Linux/GCC container (macOS).
+
+    The Display suites need GNU ld (--wrap) and glibc, so on macOS they run in
+    the image from tools/linux-host/Dockerfile, matching ubuntu-latest CI.
+    """
+
+    docker = shutil.which("docker")
+    hint = "install with: brew install colima docker && brew services start colima"
+    if not docker:
+        fail_line(f"Docker CLI not found; {hint}")
+        return None
+    info = subprocess.run(
+        [docker, "info"], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL
+    )
+    if info.returncode != 0:
+        fail_line(f"Docker is not running; start it with: colima start ({hint})")
+        return None
+    build = subprocess.run(
+        [docker, "build", "-q", "-t", LINUX_HOST_IMAGE, str(LINUX_HOST_DOCKERFILE_DIR)],
+        stdout=subprocess.PIPE,
+        stderr=subprocess.STDOUT,
+        text=True,
+        errors="replace",
+    )
+    if build.returncode != 0:
+        fail_line(f"Linux host image build failed: {clean_line(build.stdout or '')}")
+        return None
+    pass_line(f"Linux host image ready: {LINUX_HOST_IMAGE}")
+    return [
+        docker, "run", "--rm",
+        "-v", f"{scale}:/work/KegScaleESP",
+        "-v", f"{display}:/work/KegScaleESPDisplay",
+        "-w", "/work/KegScaleESPDisplay",
+        "-e", "NO_COLOR=1",
+        "-e", "KEGSCALE_SCALE_ROOT=/work/KegScaleESP",
+        LINUX_HOST_IMAGE,
+        "bash", "tests/run_host_tests.sh",
+    ]
+
+
 def require_directory(label: str, path: Path) -> bool:
     if not path.is_dir():
         fail_line(f"{label} repository missing: {path}")
@@ -212,6 +264,12 @@ def main() -> int:
         "--no-color",
         action="store_true",
         help="Disable ANSI colors while keeping PASS:/FAIL: prefixes.",
+    )
+    parser.add_argument(
+        "--native-display",
+        action="store_true",
+        help="macOS: run the Display host suite with the local compiler "
+        "instead of the Linux Docker container (expected to fail).",
     )
     args = parser.parse_args()
 
@@ -247,18 +305,35 @@ def main() -> int:
         if scale_cmd is None or display_cmd is None:
             fail_line("All-regression summary: WSL path preflight failed")
             return 1
+    elif sys.platform == "darwin" and not args.native_display:
+        # Scale suite builds with Apple clang; Display needs Linux/GCC.
+        scale_cmd = ["bash", "tests/run_host_tests.sh"]
+        display_cmd = docker_linux_command(scale, display)
+        if display_cmd is None:
+            fail_line("All-regression summary: Docker preflight failed")
+            return 1
     else:
         scale_cmd = ["bash", "tests/run_host_tests.sh"]
         display_cmd = ["bash", "tests/run_host_tests.sh"]
 
-    suites.extend(
-        [
-            ("Scale host regressions", scale_cmd, scale),
+    suites.append(("Scale host regressions", scale_cmd, scale))
+    web_preview = scale / "tools" / "check_web_preview.py"
+    if web_preview.is_file():
+        suites.append(
             (
                 "Scale Playwright web/UI regressions",
-                [sys.executable, str(scale / "tools" / "check_web_preview.py")],
+                [sys.executable, str(web_preview)],
                 scale,
-            ),
+            )
+        )
+    else:
+        # Removed from Scale dev with the classic web UI (b418a39).
+        pass_line(
+            f"Scale Playwright web/UI regressions skipped: {web_preview} "
+            "not in this checkout"
+        )
+    suites.extend(
+        [
             ("Display/e-paper/Touch host regressions", display_cmd, display),
             (
                 "Firmware signed release validation",
