@@ -2,7 +2,7 @@
 
 KegScale sits under your keg and tells you how much beer is left, how fast it is going, and when it will run out. It works on your home Wi-Fi with no account: open it in any phone or computer browser. Two extras are optional:
 
-- **The KegScale app** (Android) sets the scale up over Bluetooth and shows your kegs on your phone.
+- **The KegScale app** (iPhone and Android) sets the scale up over Bluetooth and shows your kegs on your phone.
 - **KegScale Cloud** lets you check your kegs away from home, get phone alerts, share a scale with friends, and keep a copy of your history off the scale.
 
 Setup takes about 15 minutes.
@@ -19,7 +19,7 @@ Setup takes about 15 minutes.
 
 **Optional:**
 
-- An Android phone with the KegScale app (see [The KegScale app](#the-kegscale-app)). There is no iPhone app yet; iPhone users use the browser.
+- An iPhone or Android phone with the KegScale app (see [The KegScale app](#the-kegscale-app)). Without the app, use a browser.
 - The KegScale e-Ink display or a touchscreen. Both are covered in Step 5.
 
 ## Step 1: Place and power the scale
@@ -31,6 +31,8 @@ Put the scale on a hard, level floor or shelf where the keg will live, then plug
 3. Keep it within good Wi-Fi range. Inside a metal kegerator the signal is weaker, so try the setup near where it will finally sit.
 4. Plug the scale into a USB wall adapter. The scale starts in about 10 seconds.
 
+Some scales have a red status light. Flashing means the scale is in setup or connecting to Wi-Fi, solid means it is connected, and off means it has no power.
+
 A brand-new scale has no Wi-Fi saved, so it waits to be set up. Go to Step 2.
 
 The scale holds up to **200 lb**, enough for a full half-barrel keg (about 160 lb) with room to spare. Do not stand on it or load it past 200 lb.
@@ -41,7 +43,7 @@ There are two ways. Use the app if you have it; otherwise use the setup network,
 
 ### With the KegScale app (Bluetooth)
 
-1. Turn on Bluetooth on your phone and stand within a few metres of the scale.
+1. Turn on Bluetooth on your phone and stand within a few metres of the scale. If the phone asks whether KegScale may use Bluetooth or find devices on your local network, allow it.
 2. In the app, tap **+** (Add a scale). Under **New scale**, your scale shows as **KegScale-XXXX · Needs Wi-Fi**. Tap it.
 3. Pick your home Wi-Fi from the list the scale found (tap **Scan again** if it is missing, or **Other network** for a hidden one) and enter the password. The password is encrypted between the phone and the scale.
 4. If you are signed in to KegScale Cloud, leave **Link to KegScale Cloud** on to link the scale at the same time.
@@ -108,7 +110,9 @@ Changing the serving size later (say pints to cans) only changes how servings ar
 
 ## Step 5 (optional): Pair a display or touchscreen
 
-Each pairing takes about a minute and uses a 6-digit code so a neighbour's scale can never grab your display. The pairing window stays open for 5 minutes.
+Each pairing takes about a minute and uses a 6-character code so a neighbour's scale can never grab your display. The pairing window stays open for 5 minutes.
+
+The steps below use the scale's web page. You can do the same in the app while you are at home: open the scale, then **Manage > Displays**.
 
 **E-Ink display** (battery display by the tap, talks to the scale over Bluetooth)
 
@@ -119,7 +123,7 @@ Each pairing takes about a minute and uses a 6-digit code so a neighbour's scale
 
 <img src="images/display.png" alt="Entering the display's pairing code" width="320">
 
-5. On the same page choose what it shows: servings or percent left, beer name, gallons, serving size. The **preview** shows exactly what the display will look like with your keg's numbers before you save. Changes reach the display at its next check-in.
+5. On the same page choose what it shows: servings or percent left, beer name, gallons, serving size. The **preview** shows exactly what the display will look like with your keg's numbers before you save. Changes reach the display at its next check-in. In the app, this is **Manage > What the e-Ink display shows**.
 
 <img src="images/einkprev.png" alt="E-ink display settings with the live preview" width="320">
 
@@ -155,7 +159,7 @@ The scale's web page has four tabs: **Tap** (what is left), **History** (every p
 
 <img src="images/tap.png" alt="The Tap page in the Keg view" width="320">
 
-**History.** Every pour is logged with its size and time, along with keg changes. You get pours this keg, an estimated empty date, a pour-size breakdown, busiest day, fastest kick, milestones and more. Events the scale could not call a pour are labelled, for example *Weight added* (something set on the keg), *Large removal* or *Keg removed* and *Keg returned* (the keg lifted and put back). If a line is wrong, you can remove it; clearing offers this keg, today, or everything.
+**History.** Every pour is logged with its size and time, along with keg changes. You get pours this keg, an estimated empty date, a pour-size breakdown, busiest day, fastest kick, milestones and more. Events the scale could not call a pour are labelled, for example *Weight added* (something set on the keg), *Large removal* or *Keg removed* and *Keg returned* (the keg lifted and put back). If something is set on the keg and taken off again within 30 minutes, the scale does not count it as a pour. If a line is wrong, you can remove it; clearing offers this keg, today, or everything.
 
 <img src="images/history.png" alt="Lifetime stats" width="320">
 
@@ -167,7 +171,10 @@ The scale's web page has four tabs: **Tap** (what is left), **History** (every p
 
 ## The KegScale app
 
-The app is free and works at home with no account. It is in testing on Google Play for Android; to join, email support (address at the end of this guide) with the Google account you use on your phone, and you will get an invitation. There is no iPhone app yet.
+The app is free and works at home with no account. It is in testing on both iPhone and Android, so you need an invitation. Email support (address at the end of this guide) and say which phone you have:
+
+- **iPhone:** include the email address of your Apple Account. You install the app through Apple's free **TestFlight** app.
+- **Android:** include the Google account you use on your phone. You install the app from Google Play.
 
 **Adding scales.** Tap **+** (Add a scale). The app looks for scales two ways at once: over Bluetooth for new scales that need Wi-Fi, and across your Wi-Fi for scales already set up. Tap a scale under **Already on your Wi-Fi** to add it, or type its address. If the scale has a PIN (see [Updates and security](#updates-and-security)), the app asks for it once.
 
@@ -177,28 +184,37 @@ The app is free and works at home with no account. It is in testing on Google Pl
 | --- | --- |
 | Taps | Every keg at a glance, as cards, a tap list or tiles. Tap a keg for its details. |
 | History | Pours and keg changes from all your scales on one timeline |
-| Settings | Your KegScale Cloud account, add a scale, vibration, phone notifications, privacy policy, app version |
+| Settings | Your KegScale Cloud account, your scales, add a scale, theme, vibration, phone notifications, privacy policy, app version |
 
 **One scale.** Tap a keg to open it. It has four sections:
 
-- **Overview:** the level as a keg, glass, gauge or big number, with servings and gallons left and the estimated empty date. **Change keg** starts the new-keg steps.
-- **History** and **Stats:** the same pours and numbers as the scale's own page.
-- **Manage:** the keg profile, sharing and alerts (with Cloud), **Calibrate**, firmware updates, the scale's network address, **Web page** (opens the scale's own page in your browser), and **Link to KegScale Cloud**.
+- **Overview:** the level as a keg, glass, gauge or big number, with servings and gallons left, the estimated empty date and the weight on the scale. **Change keg** starts the new-keg steps.
+- **History** and **Stats:** the same pours and numbers as the scale's own page. With Cloud, Stats also shows your awards: milestones, records and streaks.
+- **Manage:** everything else about the scale:
+  - the keg profile, and **Manage history** (export, or remove mistakes)
+  - **Sharing** and **Alerts** (with Cloud)
+  - **Calibrate**, **Wi-Fi**, **Displays**, **Scale PIN** and **Firmware updates**
+  - **Web page**, which opens the scale's own page in your browser
+  - **Link to KegScale Cloud**
+  - **Get help**, which sends a support bundle
 
-**At home and away.** When your phone is on the same Wi-Fi as the scale, the app talks straight to it. Away from home, the app shows what the scale last sent to KegScale Cloud, if it is linked. Calibrating needs you at home; changing the keg and checking for updates also work away from home through Cloud.
+**At home and away.** When your phone is on the same Wi-Fi as the scale, the app talks straight to it. Away from home, the app shows what the scale last sent to KegScale Cloud, if it is linked. Calibrating, pairing displays and changing the Wi-Fi or PIN need you at home. Changing the keg, checking for updates and choosing what the e-Ink display shows also work away from home through Cloud.
 
-**App updates.** When a new version is on Google Play, a card at the top of **Taps** says so. Tap **Update**; it downloads while you keep using the app, then tap **Restart now**.
+**App updates.**
+
+- **iPhone:** updates come through TestFlight. Turn on **Automatic Updates** for KegScale there, or open TestFlight and tap **Update**.
+- **Android:** when a new version is on Google Play, a card at the top of **Taps** says so. Tap **Update**; it downloads while you keep using the app, then tap **Restart now**.
 
 ## KegScale Cloud
 
 KegScale Cloud is optional. Your scale keeps working at home without it. With it you can:
 
 - check your kegs from anywhere in the app;
-- get phone alerts: running low, keg taken off, new keg, scale offline, or every pour;
+- get phone alerts: running low, keg taken off, new keg, scale offline, awards, or every pour;
 - share a scale with friends, family or housemates;
 - keep a copy of your pour history off the scale.
 
-**During testing, Cloud is free.** You need a Scale Key from support to turn it on.
+**During testing, Cloud is free.** You need a Scale Key to turn it on; support gives them out free.
 
 **1. Sign in.** In the app, go to **Settings > Sign in to KegScale Cloud**. Enter your email and tap **Email me a code**, then enter the 6-digit code from the email (it lasts 10 minutes). There is no password. After signing in, the app goes back to your taps.
 
@@ -211,7 +227,7 @@ KegScale Cloud is optional. Your scale keeps working at home without it. With it
 
 The scale's own page shows the link under **Settings > KegScale Cloud**: its status, the last check-in, **Check in now** and **Unlink**. The scale checks in every few minutes, and every minute while someone has it open in the app.
 
-**Alerts.** Open the scale in the app, then **Manage > Alerts**. Choose a **Running low** level (sent once per keg) and turn on the alerts you want. The first time, Android asks whether KegScale may send notifications: allow it.
+**Alerts.** Open the scale in the app, then **Manage > Alerts**. Choose a **Running low** level (sent once per keg) and turn on the alerts you want. **Awards** tells you about milestones and records, such as your biggest pour yet. If your phone asks whether KegScale may send notifications, allow it.
 
 **Sharing a scale.** Only the scale's owner can share it. Open the scale, then **Manage > Sharing**, enter the person's email and tap **Invite**. Everyone you share with sees the keg level, history and alerts. You can also let them:
 
@@ -221,7 +237,14 @@ The scale's own page shows the link under **Settings > KegScale Cloud**: its sta
 | Calibrate | Zero and calibrate the scale, at the scale |
 | Change settings | Display layout, history clean-up and update checks |
 
-The person gets an invitation email. The link in it opens the app, or the Play Store if they don't have it yet. They must sign in with **the same email address the invitation was sent to**, then tap **Accept**. People you share with don't need their own Scale Key. You can change their permissions or tap **Stop sharing** at any time; they can also leave with **Stop seeing this scale**.
+The person gets an invitation email. They must sign in to the app with **the same email address the invitation was sent to**, then tap **Accept**.
+
+- **Android:** the link in the email opens the app, or Google Play if they don't have it yet.
+- **iPhone:** they open the KegScale app and sign in. The invitation is waiting on **Taps**.
+
+While the app is in testing, they also need an invitation to the app itself (see [The KegScale app](#the-kegscale-app)).
+
+People you share with don't need their own Scale Key. You can change their permissions or tap **Stop sharing** at any time; they can also leave with **Stop seeing this scale**.
 
 **Unlinking and leaving.** **Manage > Unlink from KegScale Cloud** stops the scale checking in; its history stays in your account, read-only. **Remove from this phone** only removes it from the app. To delete your account and everything in it, open your account page in the app and use **Delete account**.
 
@@ -270,9 +293,9 @@ The **Keg Activity** event is the one to use for automations, for example a noti
 
 Leave the channel on **Production**. Beta gets new features earlier; Development is experimental and can be unstable.
 
-**App updates** come from Google Play; see [The KegScale app](#the-kegscale-app).
+**App updates** come from TestFlight on iPhone and Google Play on Android; see [The KegScale app](#the-kegscale-app).
 
-**Optional PIN.** By default anyone on your home network can open the scale's pages. To lock the settings, open **Settings > Security** and set a PIN of 6 to 12 digits. Every page then asks for it, and you stay signed in until 30 minutes of inactivity. The app asks for the PIN once per phone. The pages use plain HTTP on your local network, so the PIN keeps others out but does not encrypt traffic.
+**Optional PIN.** By default anyone on your home network can open the scale's pages. To lock the settings, open **Settings > Security** (or **Manage > Scale PIN** in the app) and set a PIN of 6 to 12 digits. Every page then asks for it, and you stay signed in until 30 minutes of inactivity. The app asks for the PIN once per phone and remembers it. The pages use plain HTTP on your local network, so the PIN keeps others out but does not encrypt traffic.
 
 If you forget the PIN, it can only be cleared through the scale's USB connection; contact support.
 
@@ -285,9 +308,9 @@ Most problems are fixed by one of the steps below. If not, send support a bundle
 | Problem | What to do |
 | --- | --- |
 | Can't find the scale's page | In the app, tap **+** and look under **Already on your Wi-Fi**. In a browser, try `http://KegScale-XXXX.local`, or look up its address in your router's device list. Phone and scale must be on the same network. |
-| The app doesn't find a new scale | Turn on Bluetooth and allow the app's Bluetooth (Nearby devices) permission, stand within a few metres, and tap **Look again**. A new scale shows up only until it has Wi-Fi. You can always use the setup network instead (Step 2). |
-| The app doesn't find a scale on Wi-Fi | Make sure the phone is on the same Wi-Fi as the scale (not mobile data or a guest network). Or type its address under **Or enter its address**. |
-| New router or Wi-Fi password | If the scale can't connect at start-up, it goes back into setup: use the app or the **KegScale-Setup-XXXX** network (Step 2). Still on the old Wi-Fi? **Settings > Wi-Fi > Forget Wi-Fi and restart**. Calibration and keg settings are kept. |
+| The app doesn't find a new scale | Turn on Bluetooth and allow the app to use it (on Android the permission is called Nearby devices), stand within a few metres, and tap **Look again**. A new scale shows up only until it has Wi-Fi. You can always use the setup network instead (Step 2). |
+| The app doesn't find a scale on Wi-Fi | Make sure the phone is on the same Wi-Fi as the scale (not mobile data or a guest network). On iPhone, also check that KegScale is turned on under **Settings > Privacy & Security > Local Network**. Or type its address under **Or enter its address**. |
+| New router or Wi-Fi password | If the scale can't connect at start-up, it goes back into setup: use the app or the **KegScale-Setup-XXXX** network (Step 2). Still on the old Wi-Fi? **Settings > Wi-Fi > Forget Wi-Fi and restart**, or **Manage > Wi-Fi > Change Wi-Fi network** in the app. Calibration and keg settings are kept. |
 | Readings drift or jump | Check nothing touches the top plate and the surface is level and solid. Then redo **Settings > Calibration**. |
 | Beer left looks wrong | Check the keg size and empty keg weight under **Settings > Keg profile**. After a keg change, use **Replace keg** (or **Change keg** in the app). |
 | A pour was missed or a wrong event logged | Remove the line in **History**. Things set on or lifted off the keg show as Weight added, Large removal, or Keg removed and returned. |
@@ -297,10 +320,10 @@ Most problems are fixed by one of the steps below. If not, send support a bundle
 | No sign-in code email | Check spam, and that the address is typed correctly. Codes last 10 minutes; tap **Email me a code** again for a new one. |
 | Invitation says it's for another email | Sign out in the app, then sign in with the address the invitation was sent to. Or ask the owner to invite the address you use. |
 | Away from home, the keg isn't updating | Check the scale is linked (**Manage > KegScale Cloud**, or **Settings > KegScale Cloud** on the scale's page) and that the last check-in is recent. **Paused** means your Cloud time has run out: add a Scale Key. |
-| No alerts on the phone | Check **Manage > Alerts** for that scale, and that notifications for KegScale are allowed in Android settings. Alerts need the scale linked to Cloud. |
+| No alerts on the phone | Check **Manage > Alerts** for that scale, and that notifications for KegScale are allowed in your phone's settings. Alerts need the scale linked to Cloud. |
 | Forgot the PIN | It can only be cleared over the scale's USB connection; contact support. |
 | Scale replaced | Restore your history backup on the new scale ([Replacing a scale](#replacing-a-scale)). |
 | Start completely over | **Settings > Reset & restore > Factory reset** (type RESET). It erases Wi-Fi, calibration, keg profile, pairings, Home Assistant, the Cloud link and the PIN, then restarts into setup. Pour history is kept. |
-| Anything else | **Settings > Diagnostics > Download support bundle** and send it to support. If a **Crash report** shows there, download it too. |
+| Anything else | In the app, **Manage > Get help > Send support bundle**. Or on the scale's page, **Settings > Diagnostics > Download support bundle** and send it to support. If a **Crash report** shows there, download it too. |
 
 **Support:** email <perry.khris+kegsupport@gmail.com> and attach the support bundle if you can.
