@@ -46,7 +46,7 @@ There are two ways. Use the app if you have it; otherwise use the setup network,
 1. Turn on Bluetooth on your phone and stand within a few metres of the scale. If the phone asks whether KegScale may use Bluetooth or find devices on your local network, allow it.
 2. In the app, tap **+** (Add a scale). Under **New scale**, your scale shows as **KegScale-XXXX · Needs Wi-Fi**. Tap it.
 3. Pick your home Wi-Fi from the list the scale found (tap **Scan again** if it is missing, or **Other network** for a hidden one) and enter the password. The password is encrypted between the phone and the scale.
-4. If you are signed in to KegScale Cloud, leave **Link to KegScale Cloud** on to link the scale at the same time.
+4. If you are signed in to KegScale Cloud, leave **Link to my KegScale Cloud account** on to link the scale at the same time.
 5. Tap **Join this network**. The scale tests the password before saving it, then joins your network. Tap **Open the scale**.
 
 ### With the setup network (any phone or computer)
@@ -222,7 +222,7 @@ KegScale Cloud is optional. Your scale keeps working at home without it. With it
 
 **3. Link the scale.**
 
-- **New scale:** set it up over Bluetooth with **Link to KegScale Cloud** left on (Step 2). It links as soon as it is online.
+- **New scale:** set it up over Bluetooth with **Link to my KegScale Cloud account** left on (Step 2). It links as soon as it is online.
 - **Scale already on Wi-Fi:** with your phone on the same Wi-Fi, open the scale in the app and tap **Manage > Link to KegScale Cloud**. It shows as linked after its first check-in, within a few seconds.
 
 The scale's own page shows the link under **Settings > KegScale Cloud**: its status, the last check-in, **Check in now** and **Unlink**. The scale checks in every few minutes, and every minute while someone has it open in the app.
