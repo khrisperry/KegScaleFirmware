@@ -327,3 +327,5 @@ Most problems are fixed by one of the steps below. If not, send support a bundle
 | Anything else | In the app, **Manage > Get help > Send support bundle**. Or on the scale's page, **Settings > Diagnostics > Download support bundle** and send it to support. If a **Crash report** shows there, download it too. |
 
 **Support:** email <perry.khris+kegsupport@gmail.com> and attach the support bundle if you can.
+
+KegScale firmware includes open source software: [licenses](../../THIRD_PARTY_LICENSES.txt).

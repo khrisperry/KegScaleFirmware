@@ -5,6 +5,8 @@ The QR code for printed material is [docs/install-guide/images/guide-qr.png](doc
 
 Current Production release (November 28, 2026): scale **V2.1.11**, display **V1.4.10**, touchscreen **V1.4.27**, scale-c3 **V2.1.11**.
 
+Open source libraries used in the firmware: [third-party licenses](THIRD_PARTY_LICENSES.txt).
+
 This repository distributes OTA application images, channel manifests, and release
 notes for the Scale and both display types. Source and developer documentation:
 
