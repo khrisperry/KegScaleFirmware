@@ -56,8 +56,9 @@ The scale broadcasts a setup network named **KegScale-Setup-XXXX** (the last fou
 1. On your phone, open Wi-Fi settings and join **KegScale-Setup-XXXX**. It has no password.
 2. A setup page should open by itself. If it does not, open a browser and go to http://192.168.4.1. Some phones show "No internet" on this network; choose to stay connected.
 3. Choose your home Wi-Fi from the list. If it is hidden, tap **Network not listed?** and type the name.
-4. Enter the Wi-Fi password and tap **Save & Connect**. The scale restarts and joins your network.
-5. Reconnect your phone to your normal Wi-Fi.
+4. Enter the Wi-Fi password. Leave **Share usage data** ticked, or untick it if you prefer (see [Usage data](#usage-data)).
+5. Tap **Save & Connect**. The scale restarts and joins your network.
+6. Reconnect your phone to your normal Wi-Fi.
 
 <img src="images/portal.png" alt="The Wi-Fi setup page on the KegScale-Setup network" width="320">
 
@@ -300,6 +301,24 @@ Leave the channel on **Production**. Beta gets new features earlier; Development
 If you forget the PIN, it can only be cleared through the scale's USB connection; contact support.
 
 **KegScale Cloud** uses encrypted connections (HTTPS) between the scale, the app and the Cloud. Cloud sign-in uses one-time email codes, so there is no password to leak. The privacy policy is linked from the app's **Settings**.
+
+## Usage data
+
+Twice a day, when the scale checks for updates, it sends a short usage report to KegScale. It does this whether or not you use KegScale Cloud. The reports show us how many scales are in use, which features people use and where scales have trouble, so we can fix problems and decide what to improve.
+
+| A report contains | A report never contains |
+| --- | --- |
+| A device ID made from the scale's network hardware address. We store only a scrambled form that can't be turned back into the address. | Your Wi-Fi name or password |
+| Pours, ounces poured, and keg changes, removals and recalibrations since the last report (counts only, no times) | The scale's name, or keg and beer names |
+| The keg's size, serving size and how full it is | Your email address or internet address |
+| Which of these are in use: e-ink display, touchscreen, Home Assistant, PIN, KegScale Cloud | Individual pours or pour times |
+| Firmware version and channel, running time, restarts, Wi-Fi signal, memory and error counts | |
+
+Reports are kept for 13 months; after that only daily totals across all scales are kept. Details are in the [privacy policy](https://kegscale.daktech.us/privacy#usage-data).
+
+**To turn it off:** untick **Share usage data** on the setup page, or turn it off later on the scale's page under **Settings > Updates > Usage data**. The scale still checks for updates but sends nothing else.
+
+The update check itself goes to KegScale first, and to GitHub if KegScale can't be reached. Updates are signed either way, and the scale checks the signature before installing anything.
 
 ## Troubleshooting
 
