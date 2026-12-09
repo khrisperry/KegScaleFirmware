@@ -1,14 +1,14 @@
 {
-  "version": "V2.2.0",
-  "commit": "040c8562f3234b093e86748c90cad8ae309159bf",
+  "version": "V2.2.1",
+  "commit": "2031d023cb397607c0481fc191e0070592c58d93",
   "branch": "dev",
   "channel": "dev",
   "target": "esp32c3",
   "protocol_version": 1,
   "requires_display_protocol_min": 1,
   "requires_display_protocol_max": 1,
-  "url": "https://raw.githubusercontent.com/khrisperry/KegScaleFirmware/main/firmware/dev/esp32c3/keg_scale_esp-040c8562f323.bin",
+  "url": "https://raw.githubusercontent.com/khrisperry/KegScaleFirmware/main/firmware/dev/esp32c3/keg_scale_esp-2031d023cb39.bin",
   "size": 1458496,
-  "sha256": "308cf2f63eae172d13391977cbce659f0ee4b61578a7b79ee56d4dfcc641a704",
-  "published_at": "2026-12-09T20:29:50Z"
+  "sha256": "c0e5d11bf64fc9dde87777e9f68867d9cacd67583098ec494bbbc7aaa56dd5b6",
+  "published_at": "2026-12-09T20:57:47Z"
 }
