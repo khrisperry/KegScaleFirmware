@@ -1,18 +1,18 @@
 {
-  "version": "V1.4.27",
-  "commit": "831814c682519105727326109a9ea4fe96a88e2e",
+  "version": "V1.4.28",
+  "commit": "89ae0bc35eaddce5bab15145773a5fd36f701e2a",
   "channel": "beta",
   "target": "esp32s3",
   "hardware": "waveshare_esp32_s3_touch_lcd_4b",
   "protocol_version": 1,
   "requires_scale_wifi_protocol_min": 1,
   "requires_scale_wifi_protocol_max": 1,
-  "size": 5360800,
-  "sha256": "bf95c8da5f91f6aaf96dd14909b1ce60af1ae09b4517120dc1b7e69bfde5ec70",
-  "url": "https://raw.githubusercontent.com/khrisperry/KegScaleFirmware/main/touchscreen/beta/esp32s3/keg_scale_touchscreen-831814c68251.bin",
+  "size": 5337488,
+  "sha256": "c5e58aaf05d30e2d96197bc0f1f3196a49397e182fe9a9895bac12bbb5d807bd",
+  "url": "https://raw.githubusercontent.com/khrisperry/KegScaleFirmware/main/touchscreen/beta/esp32s3/keg_scale_touchscreen-89ae0bc35ead.bin",
   "branch": "beta",
-  "published_at": "2026-11-24T13:51:51Z",
+  "published_at": "2026-12-10T14:28:11Z",
   "source_branch": "main",
   "mirrored_from": "production",
-  "mirrored_manifest_sha256": "335c077f1cf7825097ff77309cb47153b331cccb0020cafd6b69770d27ba80d5"
+  "mirrored_manifest_sha256": "698139391008e8b321c02e33d8f3dcc76cf0a1004ceca08c70c3005bd294fe1c"
 }
