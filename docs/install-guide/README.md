@@ -318,6 +318,8 @@ Reports are kept for 13 months; after that only daily totals across all scales a
 
 **To turn it off:** untick **Share usage data** on the setup page, or turn it off later on the scale's page under **Settings > Updates > Usage data**. The scale still checks for updates but sends nothing else.
 
+**To have its reports deleted:** send us the scale's Wi-Fi MAC address (see the [privacy policy](https://kegscale.daktech.us/privacy#usage-data) for how to reach us). It's in the KegScale app on the scale's **Wi-Fi** page, and on the scale's own page under **Settings > Wi-Fi**.
+
 The update check itself goes to KegScale first, and to GitHub if KegScale can't be reached. Updates are signed either way, and the scale checks the signature before installing anything.
 
 ## Troubleshooting
