@@ -3,5 +3,5 @@
   "algorithm": "ECDSA-P256-SHA256",
   "channel": "beta",
   "key_id": "b22d59da8a84e17f",
-  "signature": "sEHZSPa8TzYm0vT6RaaUa8eMo1CcD2wpi85iJyFejnD0WwXjxHuOXXiedoVBIwSzlOBY6BamaDyNYqdAdTkQMQ=="
+  "signature": "0gDwvn4l6HVmjN0WwjDeSu/zdRnctLoYYNLmc47WL+jXXrWDSdGeEvXCufPHiZMgJ7+df9eofzaJKHry1aDMBQ=="
 }
