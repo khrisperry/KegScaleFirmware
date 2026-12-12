@@ -172,10 +172,10 @@ The scale's web page has four tabs: **Tap** (what is left), **History** (every p
 
 ## The KegScale app
 
-The app is free and works at home with no account. It is in testing on both iPhone and Android, so you need an invitation. Email support (address at the end of this guide) and say which phone you have:
+The app is free and works at home with no account.
 
-- **iPhone:** include the email address of your Apple Account. You install the app through Apple's free **TestFlight** app.
-- **Android:** include the Google account you use on your phone. You install the app from Google Play.
+- **Android:** install **KegScale** from [Google Play](https://play.google.com/store/apps/details?id=us.daktech.kegscale).
+- **iPhone:** the app is still in testing, so you need an invitation. Email support (address at the end of this guide) with the email address of your Apple Account. You install the app through Apple's free **TestFlight** app.
 
 **Adding scales.** Tap **+** (Add a scale). The app looks for scales two ways at once: over Bluetooth for new scales that need Wi-Fi, and across your Wi-Fi for scales already set up. Tap a scale under **Already on your Wi-Fi** to add it, or type its address. If the scale has a PIN (see [Updates and security](#updates-and-security)), the app asks for it once.
 
@@ -243,7 +243,7 @@ The person gets an invitation email. They must sign in to the app with **the sam
 - **Android:** the link in the email opens the app, or Google Play if they don't have it yet.
 - **iPhone:** they open the KegScale app and sign in. The invitation is waiting on **Taps**.
 
-While the app is in testing, they also need an invitation to the app itself (see [The KegScale app](#the-kegscale-app)).
+On iPhone, while the app is in testing, they also need an invitation to the app itself (see [The KegScale app](#the-kegscale-app)).
 
 People you share with don't need their own Scale Key. You can change their permissions or tap **Stop sharing** at any time; they can also leave with **Stop seeing this scale**.
 
