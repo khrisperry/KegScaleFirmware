@@ -175,7 +175,7 @@ The scale's web page has four tabs: **Tap** (what is left), **History** (every p
 The app is free and works at home with no account.
 
 - **Android:** install **KegScale** from [Google Play](https://play.google.com/store/apps/details?id=us.daktech.kegscale).
-- **iPhone:** the app is still in testing, so you need an invitation. Email support (address at the end of this guide) with the email address of your Apple Account. You install the app through Apple's free **TestFlight** app.
+- **iPhone:** install **KegScale** from the [App Store](https://apps.apple.com/app/id6839337028).
 
 **Adding scales.** Tap **+** (Add a scale). The app looks for scales two ways at once: over Bluetooth for new scales that need Wi-Fi, and across your Wi-Fi for scales already set up. Tap a scale under **Already on your Wi-Fi** to add it, or type its address. If the scale has a PIN (see [Updates and security](#updates-and-security)), the app asks for it once.
 
@@ -203,7 +203,7 @@ The app is free and works at home with no account.
 
 **App updates.**
 
-- **iPhone:** updates come through TestFlight. Turn on **Automatic Updates** for KegScale there, or open TestFlight and tap **Update**.
+- **iPhone:** updates come through the App Store. With **App Updates** on (**Settings > App Store**), they install by themselves; or open the App Store, tap your profile picture and tap **Update** next to KegScale.
 - **Android:** when a new version is on Google Play, a card at the top of **Taps** says so. Tap **Update**; it downloads while you keep using the app, then tap **Restart now**.
 
 ## KegScale Cloud
@@ -243,7 +243,6 @@ The person gets an invitation email. They must sign in to the app with **the sam
 - **Android:** the link in the email opens the app, or Google Play if they don't have it yet.
 - **iPhone:** they open the KegScale app and sign in. The invitation is waiting on **Taps**.
 
-On iPhone, while the app is in testing, they also need an invitation to the app itself (see [The KegScale app](#the-kegscale-app)).
 
 People you share with don't need their own Scale Key. You can change their permissions or tap **Stop sharing** at any time; they can also leave with **Stop seeing this scale**.
 
@@ -294,7 +293,7 @@ The **Keg Activity** event is the one to use for automations, for example a noti
 
 Leave the channel on **Production**. Beta gets new features earlier; Development is experimental and can be unstable.
 
-**App updates** come from TestFlight on iPhone and Google Play on Android; see [The KegScale app](#the-kegscale-app).
+**App updates** come from the App Store on iPhone and Google Play on Android; see [The KegScale app](#the-kegscale-app).
 
 **Optional PIN.** By default anyone on your home network can open the scale's pages. To lock the settings, open **Settings > Security** (or **Manage > Scale PIN** in the app) and set a PIN of 6 to 12 digits. Every page then asks for it, and you stay signed in until 30 minutes of inactivity. The app asks for the PIN once per phone and remembers it. The pages use plain HTTP on your local network, so the PIN keeps others out but does not encrypt traffic.
 
