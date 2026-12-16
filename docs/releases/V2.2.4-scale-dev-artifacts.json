@@ -1,0 +1,13 @@
+[
+  {
+    "device": "firmware",
+    "channel": "dev",
+    "signed": true,
+    "signature_key_id": "b22d59da8a84e17f",
+    "version": "V2.2.4",
+    "commit": "9b0cfa801228e4dbce7f8d04570652aaf6849b41",
+    "size": 1725200,
+    "sha256": "24159351fed187a198d0ad679214318d32f793bbd667b9ec0aa2ddbfda518d31",
+    "url": "https://raw.githubusercontent.com/khrisperry/KegScaleFirmware/main/firmware/dev/esp32s3/keg_scale_esp-9b0cfa801228.bin"
+  }
+]
