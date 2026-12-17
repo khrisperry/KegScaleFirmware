@@ -1,0 +1,13 @@
+[
+  {
+    "device": "display",
+    "channel": "dev",
+    "signed": true,
+    "signature_key_id": "b22d59da8a84e17f",
+    "version": "V1.4.12",
+    "commit": "2e6abebdfe71193786b0049b53c1f871bfed969d",
+    "size": 1303344,
+    "sha256": "e70cc1b737e8dc7ba370dcf479a1d40d973b916baa9bfa6c1df38ec90c65f750",
+    "url": "https://raw.githubusercontent.com/khrisperry/KegScaleFirmware/main/display/dev/esp32/keg_scale_display-2e6abebdfe71.bin"
+  }
+]
