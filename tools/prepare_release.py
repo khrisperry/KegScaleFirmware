@@ -23,6 +23,7 @@ import subprocess
 import sys
 
 from ota_signing import sign_manifest
+import changelog
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -351,6 +352,17 @@ if __name__ == '__main__':
         help='Build directory of the ESP32-C3 scale image (scale-c3). Default: <scale-root>/build_c3.',
     )
     args = parser.parse_args()
+
+    # Every published version needs plain-words release notes (shown on
+    # kegscale.daktech.us/changelog, in the app and on the scale's web page).
+    _notes = changelog.load()
+    for _device in args.devices or ['scale', 'display', 'touchscreen']:
+        if changelog.find(_notes, _device, args.version) is None:
+            raise SystemExit(
+                f'docs/changelog.json has no entry for '
+                f'{changelog.notes_device(_device)} {args.version}: add release notes first '
+                '(python tools/changelog.py check)'
+            )
 
     prepare(
         args.version,

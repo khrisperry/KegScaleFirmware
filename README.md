@@ -120,6 +120,17 @@ Offline regression test, using temporary test keys and a local bare Git remote:
 python tests/publish_validated_dev_test.py
 ```
 
+## Release notes
+
+Every version gets plain-words notes in [docs/changelog.json](docs/changelog.json)
+before it is published: a one-line summary plus "fixed", "changed" and "added"
+lists, written for scale owners. KegScale Cloud shows them at
+https://kegscale.daktech.us/changelog and to the app; the scale's web page links
+there. `prepare_release.py` refuses a version with no entry,
+`promote_dev_to_production.py` fills in its `production` date, and
+`release_check.py` checks every published version has one. Check the file with
+`python tools/changelog.py check`.
+
 ## Publishing
 
 Source pushes do not automatically publish. Local releases use ESP-IDF 6.0.1,

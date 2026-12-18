@@ -1,0 +1,188 @@
+{
+  "schema": 1,
+  "note": "Plain-words release notes shown on kegscale.daktech.us/changelog, in the app and on the scale's web page. Add an entry before publishing a version to Dev; promote_dev_to_production.py fills in the production date. 'scale' covers both S3 and C3 scales.",
+  "devices": {
+    "scale": "Scale",
+    "display": "e-Ink display",
+    "touchscreen": "Touchscreen"
+  },
+  "entries": [
+    {
+      "device": "scale",
+      "version": "V2.2.8",
+      "dev": "2026-12-17",
+      "production": null,
+      "summary": "Steadier memory while the scale checks for updates.",
+      "fixed": [
+        "Web requests also wait while the update check's secure connection stays open, so the scale doesn't run short of memory."
+      ],
+      "changed": [],
+      "added": []
+    },
+    {
+      "device": "scale",
+      "version": "V2.2.7",
+      "dev": "2026-12-17",
+      "production": null,
+      "summary": "No more running out of memory when the web page is open during an update check.",
+      "fixed": [
+        "With the scale's web page open (History especially) during an update check, free memory could fall to about 1 KB. Web requests now wait up to 5 seconds while the update check's secure connection is open."
+      ],
+      "changed": [
+        "During an update check, web pages and the History list can take up to 5 seconds longer to answer. Live weight and update progress still answer right away."
+      ],
+      "added": []
+    },
+    {
+      "device": "scale",
+      "version": "V2.2.6",
+      "dev": "2026-12-16",
+      "production": null,
+      "summary": "No false pour after a restart.",
+      "fixed": [
+        "After a restart the scale could compare against a removed history entry and log a pour that didn't happen. Removed entries now remember the settled weight."
+      ],
+      "changed": [],
+      "added": []
+    },
+    {
+      "device": "scale",
+      "version": "V2.2.5",
+      "dev": "2026-12-16",
+      "production": null,
+      "summary": "Remove any pours and kegs from History.",
+      "fixed": [],
+      "changed": [
+        "History → Select on the scale's web page shows entries grouped by keg with a checkbox on each. Remove the ticked ones in one go, with no limit. This replaces the Remove last, Remove today and Remove this keg buttons."
+      ],
+      "added": []
+    },
+    {
+      "device": "scale",
+      "version": "V2.2.4",
+      "dev": "2026-12-16",
+      "production": null,
+      "summary": "No false pours while the e-Ink display is connected.",
+      "fixed": [
+        "The weight reads slightly low while the e-Ink display checks in over Bluetooth, which could log small pours that didn't happen. The scale now waits for the link to end and the weight to settle before deciding on a pour, and withdraws a pour if the weight comes back."
+      ],
+      "changed": [],
+      "added": []
+    },
+    {
+      "device": "scale",
+      "version": "V2.2.3",
+      "dev": "2026-12-10",
+      "production": "2026-12-10",
+      "summary": "Wi-Fi MAC shown in Settings.",
+      "fixed": [],
+      "changed": [],
+      "added": [
+        "Settings → Wi-Fi shows the scale's Wi-Fi MAC address, for support or to ask for its usage reports to be deleted."
+      ]
+    },
+    {
+      "device": "scale",
+      "version": "V2.2.2",
+      "dev": "2026-12-09",
+      "production": "2026-12-10",
+      "summary": "Lower memory use during the update check.",
+      "fixed": [
+        "The update check holds less memory during its secure connection."
+      ],
+      "changed": [],
+      "added": []
+    },
+    {
+      "device": "scale",
+      "version": "V2.2.1",
+      "dev": "2026-12-09",
+      "production": "2026-12-10",
+      "summary": "Bluetooth setup carries the Share usage data choice.",
+      "fixed": [],
+      "changed": [
+        "When you set up a scale from the app, your Share usage data choice is saved on the scale."
+      ],
+      "added": []
+    },
+    {
+      "device": "scale",
+      "version": "V2.2.0",
+      "dev": "2026-12-09",
+      "production": "2026-12-10",
+      "summary": "Update check through KegScale Cloud, with an optional usage report.",
+      "fixed": [],
+      "changed": [
+        "The twice-daily update check makes one request to KegScale Cloud instead of four to GitHub, and falls back to GitHub if the cloud can't answer. Updates are still checked with the same release signatures."
+      ],
+      "added": [
+        "Share usage data (on by default, can be turned off): an anonymous summary of pours, features in use and scale health, sent with the update check. Keg names are never sent."
+      ]
+    },
+    {
+      "device": "display",
+      "version": "V1.4.12",
+      "dev": "2026-12-17",
+      "production": null,
+      "summary": "Reliable check-ins with the scale.",
+      "fixed": [
+        "When a Bluetooth connection dropped, the display gave up for that wake. It now keeps retrying for the whole 10 seconds. Check-ins went from about 65% to about 99%."
+      ],
+      "changed": [],
+      "added": []
+    },
+    {
+      "device": "display",
+      "version": "V1.4.11",
+      "dev": "2026-12-15",
+      "production": null,
+      "summary": "Retries dropped connections; saves battery when the scale is off.",
+      "fixed": [
+        "A dropped Bluetooth connection is retried in the same wake instead of waiting for the next one."
+      ],
+      "changed": [
+        "If the scale stays unreachable, the display backs off more gently: 5 minutes between tries after 3 to 12 misses in a row, 15 minutes after 13 to 24, then its hourly check."
+      ],
+      "added": []
+    },
+    {
+      "device": "display",
+      "version": "V1.4.10",
+      "dev": "2026-11-20",
+      "production": "2026-11-24",
+      "summary": "Rebuilt on the newer ESP-IDF 6.1 toolchain.",
+      "fixed": [],
+      "changed": [
+        "Same features as before, built with the same toolchain the scale uses."
+      ],
+      "added": []
+    },
+    {
+      "device": "touchscreen",
+      "version": "V1.4.28",
+      "dev": "2026-11-25",
+      "production": "2026-12-10",
+      "summary": "Simpler Setup, faster screens.",
+      "fixed": [],
+      "changed": [
+        "Setup is split into Wi-Fi, Scales and Brightness, each on its own page.",
+        "Wi-Fi: tap a network from the list to enter its password. It only scans on its own when Wi-Fi isn't working.",
+        "Scales: one card per scale with Change scale and Remove pairing.",
+        "Screens respond faster to taps."
+      ],
+      "added": []
+    },
+    {
+      "device": "touchscreen",
+      "version": "V1.4.27",
+      "dev": "2026-11-20",
+      "production": "2026-11-24",
+      "summary": "Rebuilt on the newer ESP-IDF 6.1 toolchain.",
+      "fixed": [],
+      "changed": [
+        "Same features as before, built with the same toolchain the scale uses."
+      ],
+      "added": []
+    }
+  ]
+}

@@ -19,6 +19,7 @@ import sys
 from urllib.parse import urlparse
 
 from ota_signing import load_public_metadata, verify_manifest
+import changelog
 
 ROOT = Path(__file__).resolve().parents[1]
 CONTRACT_PATH = ROOT / "release_contract.json"
@@ -548,6 +549,33 @@ def validate_source_docs(scale_root, display_root):
         passed("source pairing, wake-policy, hardware, protocol, and hardening docs are synchronized")
 
 
+
+def validate_changelog(manifests):
+    """Every published version needs plain-words release notes; Production
+    ones need their production date (set by promote_dev_to_production.py)."""
+    try:
+        data = changelog.load()
+    except (FileNotFoundError, json.JSONDecodeError) as exc:
+        fail(f"docs/changelog.json unreadable: {exc}")
+        return
+    problems = changelog.validate(data)
+    for problem in problems:
+        fail(f"changelog: {problem}")
+    if not problems:
+        passed("docs/changelog.json is valid")
+    for (device, channel), manifest in sorted(manifests.items()):
+        if not manifest or not manifest.get("version"):
+            continue
+        version = manifest["version"]
+        entry = changelog.find(data, device, version)
+        if entry is None:
+            fail(f"{device}/{channel}: no changelog entry for {version}")
+        elif channel == "production" and not entry.get("production"):
+            fail(f"{device}/{channel}: changelog entry for {version} has no production date")
+        else:
+            passed(f"{device}/{channel}: changelog entry for {version}")
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument(
@@ -688,6 +716,7 @@ def main():
             )
 
     if not args.skip_docs:
+        validate_changelog(manifests)
         validate_firmware_docs(contract)
         validate_source_docs(scale_root, display_root)
 

@@ -13,6 +13,7 @@ import sys
 from urllib.parse import urlparse
 
 from ota_signing import sign_manifest, verify_manifest
+import changelog
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -255,8 +256,17 @@ def main():
     stamp = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
     selected_devices = args.devices or DEFAULT_DEVICES
+    # Release notes first: refuse before touching any manifest.
+    notes = changelog.load()
+    for device in selected_devices:
+        if changelog.find(notes, device, args.version) is None:
+            raise SystemExit(
+                f"docs/changelog.json has no entry for "
+                f"{changelog.notes_device(device)} {args.version}: add release notes first"
+            )
     for device in selected_devices:
         promote_one(device, args.version, key_dir, stamp)
+        changelog.mark_production(device, args.version)
 
     beta_sync_cmd = [
         sys.executable,
