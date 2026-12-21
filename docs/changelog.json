@@ -11,7 +11,7 @@
       "device": "scale",
       "version": "V2.2.8",
       "dev": "2026-12-17",
-      "production": null,
+      "production": "2026-12-21",
       "summary": "Steadier memory while the scale checks for updates.",
       "fixed": [
         "Web requests also wait while the update check's secure connection stays open, so the scale doesn't run short of memory."
@@ -53,7 +53,7 @@
       "summary": "Remove any pours and kegs from History.",
       "fixed": [],
       "changed": [
-        "History → Select on the scale's web page shows entries grouped by keg with a checkbox on each. Remove the ticked ones in one go, with no limit. This replaces the Remove last, Remove today and Remove this keg buttons."
+        "History \u2192 Select on the scale's web page shows entries grouped by keg with a checkbox on each. Remove the ticked ones in one go, with no limit. This replaces the Remove last, Remove today and Remove this keg buttons."
       ],
       "added": []
     },
@@ -78,7 +78,7 @@
       "fixed": [],
       "changed": [],
       "added": [
-        "Settings → Wi-Fi shows the scale's Wi-Fi MAC address, for support or to ask for its usage reports to be deleted."
+        "Settings \u2192 Wi-Fi shows the scale's Wi-Fi MAC address, for support or to ask for its usage reports to be deleted."
       ]
     },
     {
