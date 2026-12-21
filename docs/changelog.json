@@ -123,7 +123,7 @@
       "device": "display",
       "version": "V1.4.12",
       "dev": "2026-12-17",
-      "production": null,
+      "production": "2026-12-21",
       "summary": "Reliable check-ins with the scale.",
       "fixed": [
         "When a Bluetooth connection dropped, the display gave up for that wake. It now keeps retrying for the whole 10 seconds. Check-ins went from about 65% to about 99%."
