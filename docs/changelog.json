@@ -9,6 +9,20 @@
   "entries": [
     {
       "device": "scale",
+      "version": "V2.2.9",
+      "dev": "2026-12-21",
+      "production": null,
+      "summary": "Fewer false pours from slow weight drift.",
+      "fixed": [
+        "A reading that slowly slides back down (for example as the kegerator cycles) is no longer recorded as a string of small pours, and a slow creep up is no longer recorded as weight added. Real pours, even slow ones, are still recorded."
+      ],
+      "changed": [],
+      "added": [
+        "If you share usage reports, they now include a check that the pours add up (counts and weights only, no pour times)."
+      ]
+    },
+    {
+      "device": "scale",
       "version": "V2.2.8",
       "dev": "2026-12-17",
       "production": "2026-12-21",
@@ -53,7 +67,7 @@
       "summary": "Remove any pours and kegs from History.",
       "fixed": [],
       "changed": [
-        "History \u2192 Select on the scale's web page shows entries grouped by keg with a checkbox on each. Remove the ticked ones in one go, with no limit. This replaces the Remove last, Remove today and Remove this keg buttons."
+        "History → Select on the scale's web page shows entries grouped by keg with a checkbox on each. Remove the ticked ones in one go, with no limit. This replaces the Remove last, Remove today and Remove this keg buttons."
       ],
       "added": []
     },
@@ -78,7 +92,7 @@
       "fixed": [],
       "changed": [],
       "added": [
-        "Settings \u2192 Wi-Fi shows the scale's Wi-Fi MAC address, for support or to ask for its usage reports to be deleted."
+        "Settings → Wi-Fi shows the scale's Wi-Fi MAC address, for support or to ask for its usage reports to be deleted."
       ]
     },
     {
