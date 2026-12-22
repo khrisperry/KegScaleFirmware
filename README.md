@@ -3,7 +3,7 @@
 **Setting up a KegScale?** Read the [Installation & User Guide](docs/install-guide/README.md).
 The QR code for printed material is [docs/install-guide/images/guide-qr.png](docs/install-guide/images/guide-qr.png).
 
-Current Production release (December 21, 2026): scale **V2.2.8**, display **V1.4.12**, touchscreen **V1.4.28**, scale-c3 **V2.2.8**.
+Current Production release (December 22, 2026): scale **V2.2.9**, display **V1.4.12**, touchscreen **V1.4.28**, scale-c3 **V2.2.9**.
 
 Open source libraries used in the firmware: [third-party licenses](THIRD_PARTY_LICENSES.txt).
 
