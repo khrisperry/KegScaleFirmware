@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "current_production": {
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "versions": {
-      "scale": "V2.2.9",
+      "scale": "V2.2.10",
       "display": "V1.4.12",
       "touchscreen": "V1.4.28",
-      "scale-c3": "V2.2.9"
+      "scale-c3": "V2.2.10"
     }
   },
   "channels": {
