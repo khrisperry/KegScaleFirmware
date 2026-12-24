@@ -11,7 +11,7 @@
       "device": "scale",
       "version": "V2.2.11",
       "dev": "2026-12-23",
-      "production": null,
+      "production": "2026-12-24",
       "summary": "More free memory during update checks.",
       "fixed": [
         "On busy home networks, the scale could run very low on memory for a moment while it checked for updates. It now clears network messages sooner, so they no longer pile up during the check."
