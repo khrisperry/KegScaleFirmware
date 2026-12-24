@@ -9,6 +9,18 @@
   "entries": [
     {
       "device": "scale",
+      "version": "V2.2.12",
+      "dev": "2026-12-24",
+      "production": null,
+      "summary": "No false pour after a restart.",
+      "fixed": [
+        "When the reading had drifted slowly since the last history entry, a restart (an update or a power cut) could record that drift as a pour. The scale now remembers its weight from just before the restart. A pour made while the scale is off is still recorded."
+      ],
+      "changed": [],
+      "added": []
+    },
+    {
+      "device": "scale",
       "version": "V2.2.11",
       "dev": "2026-12-23",
       "production": "2026-12-24",
