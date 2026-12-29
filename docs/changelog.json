@@ -9,6 +9,18 @@
   "entries": [
     {
       "device": "scale",
+      "version": "V2.2.13",
+      "dev": "2026-12-28",
+      "production": null,
+      "summary": "One glass is one pour in the history.",
+      "fixed": [
+        "A slow, steady pour could be split into several pours in the history, and part of it could be left out. The scale now waits until the beer stops flowing and records the whole pour once. Glasses poured within a few seconds of each other can be recorded as one."
+      ],
+      "changed": [],
+      "added": []
+    },
+    {
+      "device": "scale",
       "version": "V2.2.12",
       "dev": "2026-12-24",
       "production": "2026-12-25",
