@@ -1,0 +1,24 @@
+[
+  {
+    "device": "firmware",
+    "channel": "dev",
+    "signed": true,
+    "signature_key_id": "b22d59da8a84e17f",
+    "version": "V2.2.14",
+    "commit": "33aba706178da77e5813450f834ed5f969941eb5",
+    "size": 1734480,
+    "sha256": "2de6358dc1285588dd15bcefcdfdb87b0635e693216f2d67478a7ce6228e8f53",
+    "url": "https://raw.githubusercontent.com/khrisperry/KegScaleFirmware/main/firmware/dev/esp32s3/keg_scale_esp-33aba706178d.bin"
+  },
+  {
+    "device": "firmware",
+    "channel": "dev",
+    "signed": true,
+    "signature_key_id": "b22d59da8a84e17f",
+    "version": "V2.2.14",
+    "commit": "33aba706178da77e5813450f834ed5f969941eb5",
+    "size": 1468608,
+    "sha256": "8778691b686db7ddea942919de096874bcb50280b81882be1d25cd82577f9ea8",
+    "url": "https://raw.githubusercontent.com/khrisperry/KegScaleFirmware/main/firmware/dev/esp32c3/keg_scale_esp-33aba706178d.bin"
+  }
+]

@@ -9,6 +9,19 @@
   "entries": [
     {
       "device": "scale",
+      "version": "V2.2.14",
+      "dev": "2026-12-29",
+      "production": null,
+      "summary": "Pours are measured more accurately, and an unsteady scale no longer logs pours that never happened.",
+      "fixed": [
+        "After the reading had drifted, a pour could be logged too small, too large, or not at all. Each pour is now measured from the weight right before it started.",
+        "A scale whose reading keeps swinging could log pours that never happened. It now waits a minute to see whether the weight really stayed down, so on an unsteady scale pours appear a minute late and small ones may not be logged."
+      ],
+      "changed": [],
+      "added": []
+    },
+    {
+      "device": "scale",
       "version": "V2.2.13",
       "dev": "2026-12-28",
       "production": null,
