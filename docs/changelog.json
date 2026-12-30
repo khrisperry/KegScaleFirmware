@@ -9,6 +9,18 @@
   "entries": [
     {
       "device": "scale",
+      "version": "V2.2.15",
+      "dev": "2026-12-30",
+      "production": null,
+      "summary": "The scale keeps more memory free when Wi-Fi traffic arrives all at once.",
+      "fixed": [
+        "After a short Wi-Fi interruption, the waiting network traffic could use up almost all of the scale's memory for a moment. The scale now accepts less of it at a time, and the rest is sent again."
+      ],
+      "changed": [],
+      "added": []
+    },
+    {
+      "device": "scale",
       "version": "V2.2.14",
       "dev": "2026-12-29",
       "production": null,
