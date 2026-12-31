@@ -9,6 +9,19 @@
   "entries": [
     {
       "device": "scale",
+      "version": "V2.2.16",
+      "dev": "2026-12-31",
+      "production": null,
+      "summary": "The scale keeps more memory free when the network stalls.",
+      "fixed": [
+        "If the network stopped responding just as the scale was due to contact KegScale Cloud or check for updates, it could use up almost all of its memory for a moment. It now waits for the network to recover first.",
+        "Updates sent to a connected touchscreen use half as much memory."
+      ],
+      "changed": [],
+      "added": []
+    },
+    {
+      "device": "scale",
       "version": "V2.2.15",
       "dev": "2026-12-30",
       "production": null,
