@@ -11,7 +11,7 @@
       "device": "scale",
       "version": "V2.2.17",
       "dev": "2026-12-31",
-      "production": null,
+      "production": "2027-01-01",
       "summary": "The scale keeps more memory free during KegScale Cloud check-ins.",
       "fixed": [
         "Web requests that arrive during a KegScale Cloud check-in now wait for it to finish, usually about a second, so the two no longer use memory at the same time."
